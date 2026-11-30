@@ -1,2 +1,2 @@
 # Technical-analysis
-術數分析影片
+技術分析影片規劃
